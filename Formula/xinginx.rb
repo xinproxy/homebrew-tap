@@ -1,28 +1,28 @@
 class Xinginx < Formula
   desc "Memory-safe reverse proxy with nginx-style configuration"
   homepage "https://xinproxy.com"
-  version "0.3.2"
+  version "0.3.3"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://dl.xinproxy.com/xinginx/0.3.2/xinginx-0.3.2-darwin-arm64.tar.gz"
-      sha256 "d2275c11ede8c7ecae03a0096b96d35255587267370bb4648f9f0c95a7cae757"
+      url "https://dl.xinproxy.com/xinginx/0.3.3/xinginx-0.3.3-darwin-arm64.tar.gz"
+      sha256 "da5e4f8450dfad26f502ad71d1562ba27de3c86cddf232344870deb3aa1582de"
     end
     on_intel do
-      url "https://dl.xinproxy.com/xinginx/0.3.2/xinginx-0.3.2-darwin-amd64.tar.gz"
-      sha256 "55410f2ff4102e640f4fa32e803c9e208e5113aaf705bbcc7a6b0cd50ffb108c"
+      url "https://dl.xinproxy.com/xinginx/0.3.3/xinginx-0.3.3-darwin-amd64.tar.gz"
+      sha256 "ee24153b2887379f67b617d85c314ecb9313d1f43ee1b05aa5452f5ff40ed9e5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://dl.xinproxy.com/xinginx/0.3.2/xinginx-0.3.2-linux-arm64-musl.tar.gz"
-      sha256 "78e01676491d35b401b4f1a17298b5cbf7446d9d91dae285806c946f606c2cea"
+      url "https://dl.xinproxy.com/xinginx/0.3.3/xinginx-0.3.3-linux-arm64-musl.tar.gz"
+      sha256 "4fde05b50992f40af1acd0ad588b66f62cef15f7f29a03faeb55d5172837279f"
     end
     on_intel do
-      url "https://dl.xinproxy.com/xinginx/0.3.2/xinginx-0.3.2-linux-amd64-musl.tar.gz"
-      sha256 "b899104dcfeb200dece9c692fefbb38cf8f52e823452b2ef4fe49168b3c4c5a2"
+      url "https://dl.xinproxy.com/xinginx/0.3.3/xinginx-0.3.3-linux-amd64-musl.tar.gz"
+      sha256 "566727099292918d9ba07b2da50c8ff38193b5633bc6b3ba45dcaccd961c89e8"
     end
   end
 
